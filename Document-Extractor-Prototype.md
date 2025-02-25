@@ -1,11 +1,12 @@
-### How might we get data out of a document into a machine readable format to reduce the manual burden of data entry for administrators?
+## Problem Statement
+**How might we get data out of a document into a machine readable format to reduce the manual burden of data entry for administrators?**
 
-**Solution:** An automated data extraction tool that converts PDFs and image files into machine-readable formats to reduce the manual burden of data entry for benefits administrators.
+* **Solution:** An automated data extraction tool that converts PDFs and image files into machine-readable formats to reduce the manual burden of data entry for benefits administrators.
 
 
-**Intended User:** Benefits administrator, likely processing paperwork as part of an application for a public benefit program like unemployment insurance (UI), SNAP, TANF, Medicaid, or the Low Income Home Energy Assistance Program (LIHEAP).
+* **Intended User:** Benefits administrator, likely processing paperwork as part of an application for a public benefit program like unemployment insurance (UI), SNAP, TANF, Medicaid, or the Low Income Home Energy Assistance Program (LIHEAP).
 
-**User Goal:** When uploaded documents are received from a member of the public, benefits administrators need a way to quickly and accurately extract data from a static file to import into case management systems to facilitate eligibility determinations and calculations. 
+* **User Goal:** When uploaded documents are received from a member of the public, benefits administrators need a way to quickly and accurately extract data from a static file to import into case management systems to facilitate eligibility determinations and calculations. 
 
 ## Demonstrative Proof-of-Concept
 To begin our technical discovery, we focused a two week sprint on developing a document extractor proof of concept (PoC) to explore what technologies could be used to help our users achieve their goal.
