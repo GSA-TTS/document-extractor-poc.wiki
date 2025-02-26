@@ -6,7 +6,7 @@
 
 * **Intended User:** Benefits administrator, likely processing paperwork as part of an application for a public benefit program like unemployment insurance (UI), SNAP, TANF, Medicaid, or the Low Income Home Energy Assistance Program (LIHEAP).
 
-* **User Goal:** When uploaded documents are received from a member of the public, benefits administrators need a way to quickly and accurately extract data from a static file to import into case management systems to facilitate eligibility determinations and calculations. 
+* **User Goal:** When uploaded documents are received from a member of the public, benefits administrators need a way to quickly and accurately extract data from a static file to import into case management systems. Having machine readable data accessible to staff facilitates eligibility determinations and calculations. 
 
 ## Demonstrative Proof-of-Concept
 To begin our technical discovery, we focused a two week sprint on developing a document extractor proof of concept (PoC) to explore what technologies could be used to help our users achieve their goal.
