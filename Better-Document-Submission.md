@@ -12,4 +12,4 @@ While some agencies have adopted mobile-first tools to enhance the front-end app
 
 Processing documents and extracting critical information to make application decisions faster and more efficiently continues to be a persistent pain point for administrators.
 
-**To address these challenges, we sought to prototype a tool that could reduce manual and redundant data entry work by streamlining document submission and data extraction, saving processing staff time, and allowing them to focus on the human part of human services.**
+**To address these challenges, we sought to prototype a tool that could reduce manual and redundant data entry work by streamlining document submission via data extraction, saving processing staff time, and allowing them to focus on the human part of human services.**
