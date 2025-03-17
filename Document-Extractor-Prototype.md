@@ -27,5 +27,3 @@ The PoC streamlines the processing of documents by leveraging automation to extr
 We are currently testing this functionality to gain a deeper understanding of how Amazon Web Services (AWS) Textract processes key attributes, such as confidence scores for extracted text, form fields, and tables. This testing will help us assess its accuracy, identify potential gaps in extraction, and determine whether additional post-processing or validation steps are needed to ensure reliable data handling. We will also explore other tools for comparison.
 
 As a future phase, the PoC should be refined to enhance extraction accuracy, integrate user feedback mechanisms, optimize the document handling pipeline for scalability, and consider security compliance, to support a robust, production-ready implementation.
-
-* [Video demo](https://drive.google.com/file/d/1RifoV9xEDl00KJ5BoRgCziiJsMbiKkwe/view?usp=drive_link)
