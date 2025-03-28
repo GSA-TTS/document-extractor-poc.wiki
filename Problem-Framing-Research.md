@@ -22,7 +22,3 @@ Research deliverables that informed our recommendation to move to prototyping:
 * [Customer Insights Deck](https://github.com/GSA-TTS/document-extractor-poc/blob/main/docs/Document%20Submission_Customer_Insights.pdf) - A research summary of key insights gathered from talking to potential customers (e.g. government agencies) about their needs and pain points related to document submission.
 * [Existing Solutions: Product Comparison (xlsx)](https://github.com/GSA-TTS/document-extractor-poc/blob/main/docs/Product%20Comparison%20Matrix%20-%20Document%20Submission.xlsx) - A market analysis of existing products in the document submission space.
 * [Potential Use Cases (xlsx)](https://github.com/GSA-TTS/document-extractor-poc/blob/main/docs/Use%20Cases%20%26%20Extraction%20Info%20-%20Document%20Submission.xlsx) - An exploration of typical documents requested across public benefit programs and what key data is manually extracted.
-
-https://github.com/user-attachments/assets/42d01e17-ee7e-453d-be17-311310bbfe53
-
-
