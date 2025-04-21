@@ -1,7 +1,22 @@
 # Sprint Outcomes
 As we continue to refine our document extractor proof-of-concept, we will log summaries of our bi-weekly sprint outcomes below. 
 
-## Sprint 2 Outcomes (March 17-28, 2025)
+## Sprint 5 Outcomes (April 14-April 25)
+Sprint goals:
+Improve accuracy of extraction by training the tool.
+* **Amazon Textract training:** Train Textract using a diverse data set. We created 5 training samples and 5 test samples for each form type (W2, 1099, DD214) with a wide variety of data and anamolies--such as names with three last names, non-English characters, etc.
+Hypothesis 1: Value Capture and Value Accuracy should increase from Round 1 to Round 2, and from Round 2 to Round 3 (original testing samples only).
+Hypothesis 2: Value Capture, and Value Accuracy should increase from Round 1 to Round 2, and from Round 2 to Round 3 (all testing samples, inlcuding the 15 new test samples with more diverse data).
+
+* **Accuracy improvements:** Overall accuracy improved with an average 22% (13 points) change from round 1 to round 3 across form types (W-2, 1099, and DD214).
+
+**Insights**
+1. We discovered that by training the model, we inadvertently trained it to ignore fields that it was previously correctly extracting data from. We were able to retrain and correct this for W-2 and 1099 but haven't had time to correct it for DD214.
+
+## Sprint 4 Outcomes (Mar 31-Apr 11)
+xx
+
+## Sprint 3 Outcomes (March 17-28, 2025)
 Goals of the sprint:
 
 * **Document classification:** Automatically classify uploaded documents (W-2, 1099, DD214) based on text keys found in the form and extract relevant fields accordingly. This will help set up the tool for training in the future. 
@@ -36,7 +51,7 @@ _Sample mark up of fields to include or exclude when creating queries for extrac
 
 1. **Lambda pre-warming and SQS optimization improve processing speed.** Round 2 saw a 33.2% (9.5 second) reduction in average processing time compared to Round 1. This improvement was driven by a combination of strategies: pre-warming Lambdas to reduce cold start delays and optimizing how jobs were managed in SQS. 
 
-## Sprint 1 Outcomes (March 3-14, 2025)
+## Sprint 2 Outcomes (March 3-14, 2025)
 Goals of the sprint:
 * **Accuracy Testing:** Test the accuracy of AWS Textract with three common forms in various conditions to understand how the technology works and what kind of patterns we need to improve.
 * **OCR Exploration:** Review landscape of open source OCR technologies and weigh pros and cons of moving forward with Textract versus an open source option.
