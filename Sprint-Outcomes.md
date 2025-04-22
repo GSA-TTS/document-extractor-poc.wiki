@@ -14,7 +14,39 @@ Hypothesis 2: Value Capture, and Value Accuracy should increase from Round 1 to 
 1. We discovered that by training the model, we inadvertently trained it to ignore fields that it was previously correctly extracting data from. We were able to retrain and correct this for W-2 and 1099 but haven't had time to correct it for DD214.
 
 ## Sprint 4 Outcomes (Mar 31-Apr 11)
-xx
+Unit Testing & Refactoring
+* Added initial unit tests using ApplicationContext, enabling easier mocking and modular code structure.
+* Refactored logic from Lambda handlers into usecases for better testability.
+* Integrated unit tests into CI pipeline.
+* Added unit tests for document fetching and writing to the database.
+* Wrote and reviewed ADRs (Architecture Decision Records) related to pytest and ApplicationContext.
+
+Codebase Organization & Cleanup
+* Created aws and documents modules for better code organization.
+* Removed unused document_classifier.py file.
+* Updated static image imports for Parcel compatibility.
+
+Authentication Implementation
+* Created user stories for login page and basic single-user authentication.
+* Combined front-end and back-end authentication tasks into a single ticket (#118).
+* Decided on simple SSO (no Login.gov integration needed).
+* Authentication development initiated and ready to be pulled into the sprint.
+
+Document Processing & Training
+* W2 custom query training initiated and additional queries identified.
+* Created and trained secondary adapter to handle >30 queries for W2 documents.
+* DD214 adapter training completed.
+* 1099-NEC training samples prepared and shared.
+
+Team Coordination & Planning
+* Active collaboration and code review among team members.
+* Discussions around optimizing model behavior (e.g., dollar sign handling in form fields).
+* Coordinated approach for document extraction accuracy testing and query adapter integration.
+* Clarified next steps for AWS cloud environment migration (staying on AWS, no need for cloud.gov).
+
+Sprint & Story Management
+* Created and assigned user stories for authentication, data consistency, and UI enhancements.
+* Planning to explore Forms context alongside core development (e.g., accuracy testing and authentication).
 
 ## Sprint 3 Outcomes (March 17-28, 2025)
 Goals of the sprint:
