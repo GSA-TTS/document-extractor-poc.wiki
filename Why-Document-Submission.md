@@ -3,13 +3,10 @@
 Building on that success, in 2024, the team evaluated a [short list](https://github.com/GSA/public-benefits-studio/blob/main/R%26D%20Shortlist%20FY24-25.pdf) of product opportunities and narrowed in on document submission processes as a key pain point of both the American public and government application processing staff.
 
 ## The Document Submission Problem
-Submitting documents is a critical part of almost all benefits applications. [Almost a third of Americans with incomes less than $30,000](https://www.pewresearch.org/internet/fact-sheet/mobile/?tabItem=64e32376-5a21-4b1d-8f8b-5f92406db984) rely on their phone for internet access, thus mobile-friendly applications are critical to meeting beneficiaries where they are. 
-[Since 2019, the adoption of mobile-responsive benefits applications has increased by 25%](https://codeforamerica.org/explore/benefits-enrollment-field-guide/?att=mobile&j=AL&app=3&dev=d), improving document submission for beneficiaries. However, processing these documents remains a burden for administrators.
+Submitting documents is a critical part of almost all benefits applications. State and federal benefits programs today face three intertwined challenges that make document submission both a user pain point and an administrative quagmire:
 
-
-State and federal benefits programs today face three intertwined challenges that make document submission both a user pain point and an administrative quagmire:
 * **Rising mobile submissions, growing back-end burden**
-Nearly one-third of Americans earning under $30K rely solely on mobile phones for internet access, and since 2019 mobile-responsiveness in benefits portals has jumped 25%. Yet while front-end uploaders have become more flexible, accepting PDFs, photos, even crumpled or handwritten forms, these unstructured files simply shift work downstream. Administrators now spend inordinate hours classifying, verifying, and keying in data from documents like W-2s, 1099s, DD214s, and others into data-management systems, delaying benefit determinations and diverting staff from higher-value tasks.
+[Almost a third of Americans with incomes less than $30,000](https://www.pewresearch.org/internet/fact-sheet/mobile/?tabItem=64e32376-5a21-4b1d-8f8b-5f92406db984) rely solely on mobile phones for internet access, and [since 2019, the adoption of mobile-responsive benefits applications has jumped by 25%](https://codeforamerica.org/explore/benefits-enrollment-field-guide/?att=mobile&j=AL&app=3&dev=d). Yet while front-end uploaders have become more flexible, accepting PDFs, photos, even crumpled or handwritten forms, these unstructured files simply shift work downstream. Administrators now spend inordinate hours classifying, verifying, and keying in data from documents like W-2s, 1099s, DD214s, and others into data-management systems, delaying benefit determinations and diverting staff from higher-value tasks.
 
 * **Manual work & error risk**
 Because forms arrive in inconsistent formats, staff must decipher legibility issues, parse multi-part names, handle non-English characters, and wrestle with poor image quality. This manual extraction process is slow, error-prone, and mentally taxing, leading to higher operational costs, approval delays, and mounting frustration for both processors and applicants.
@@ -19,11 +16,11 @@ Although commercial OCR exists, they are expensive, difficult to integrate into 
 
 ### The Solution 
 To break this cycle, government agencies need a secure, scalable document-processing solution that can:
-* Automatically classify commonly requested documents as part of application processes 
-* Accurately extract key data fields—even from low-quality images
-* Continuously improve through model training and feedback loops
-* Work alongside existing agency case-management workflows and systems including, integrating when possible.
-* Deploy safely within a compliant government cloud environment
+* **Automatically classify** commonly requested documents as part of application processes 
+* **Accurately extract key data fields**—even from low-quality images
+* **Continuously improve** through model training and feedback loops
+* **Work alongside existing agency case-management workflows** and systems including, integrating when possible.
+* **Deploy safely** within a compliant government cloud environment
 
 At the same time, teams must balance speed, ongoing costs, and long-term maintainability, including carefully weighing commercial versus open-source OCR options, so that upgrades stay current, affordable, and under agency control.
 
