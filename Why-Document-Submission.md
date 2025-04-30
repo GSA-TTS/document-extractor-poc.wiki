@@ -8,13 +8,13 @@ Submitting documents is a critical part of almost all benefits applications. [Al
 
 
 State and federal benefits programs today face three intertwined challenges that make document submission both a user pain point and an administrative quagmire:
-* **Rising Mobile Submissions, Growing Back-End Burden**
+* **Rising mobile submissions, growing back-end burden**
 Nearly one-third of Americans earning under $30K rely solely on mobile phones for internet access, and since 2019 mobile-responsiveness in benefits portals has jumped 25%. Yet while front-end uploaders have become more flexible, accepting PDFs, photos, even crumpled or handwritten forms, these unstructured files simply shift work downstream. Administrators now spend inordinate hours classifying, verifying, and keying in data from documents like W-2s, 1099s, DD214s, and others into data-management systems, delaying benefit determinations and diverting staff from higher-value tasks.
 
-* **Manual Work & Error Risk**
+* **Manual work & error risk**
 Because forms arrive in inconsistent formats, staff must decipher legibility issues, parse multi-part names, handle non-English characters, and wrestle with poor image quality. This manual extraction process is slow, error-prone, and mentally taxing, leading to higher operational costs, approval delays, and mounting frustration for both processors and applicants.
 
-* **Procurement & Technology Gaps**
+* **Procurement & technology gaps**
 Although commercial OCR exists, they are expensive, difficult to integrate into existing workflows, and as such, agencies typically procure through large, multi-year modernization projects that leave tools outdated before launch. Off-the-shelf solutions often demand heavy customization and external expertise—locking agencies into costly contracts and stymieing rapid iteration.
 
 ### The Solution 
