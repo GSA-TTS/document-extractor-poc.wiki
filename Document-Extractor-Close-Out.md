@@ -1,1 +1,0 @@
-[Document Extractor Close Out](https://drive.google.com/file/d/1-9mj122i4LfQ7fIvncxbpPA80Lli3Chi/view?usp=drive_link)
