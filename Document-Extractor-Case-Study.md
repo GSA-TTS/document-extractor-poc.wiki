@@ -1,0 +1,1 @@
+[Document Extractor Case Study](https://drive.google.com/file/d/1X0GLu2baFz7n5oOsGD6qPzR0s_ghkjGh/view?usp=drive_link)
